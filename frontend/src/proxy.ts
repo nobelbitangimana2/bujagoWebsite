@@ -5,7 +5,7 @@ import { routing } from "@/i18n/routing";
 
 const intlMiddleware = createMiddleware(routing);
 
-export default async function proxy(request: NextRequest) {
+export async function proxy(request: NextRequest) {
   const response = NextResponse.next({ request });
   const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
@@ -31,7 +31,6 @@ export default async function proxy(request: NextRequest) {
     if (request.nextUrl.pathname.startsWith("/admin")) {
       if (request.nextUrl.pathname === "/admin/login") return response;
       if (!user) return NextResponse.redirect(new URL("/admin/login", request.url));
-
     }
   } else if (request.nextUrl.pathname.startsWith("/admin")) {
     if (request.nextUrl.pathname !== "/admin/login") {
