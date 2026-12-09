@@ -1,0 +1,102 @@
+{
+  "metadata": {
+    "title": "BujaGo | Le Burundi avance ensemble",
+    "description": "Une application de transport conçue pour le Burundi. Une seule application pour les passagers et les chauffeurs, plus de choix à chaque trajet."
+  },
+  "home": {
+    "eyebrow": "Pensé pour les déplacements au Burundi",
+    "title": "Le Burundi avance ensemble.",
+    "description": "BujaGo rapproche les personnes et les lieux avec une façon plus juste et plus conviviale de se déplacer. Une seule application pour tous vos trajets.",
+    "download": "Télécharger l’application",
+    "roleNote": "Une seule application pour tous. Choisissez Passager ou Chauffeur après l’installation."
+  },
+  "nav": {
+    "about": "À propos",
+    "ride": "Voyager",
+    "drive": "Conduire",
+    "safety": "Sécurité",
+    "contact": "Contact",
+    "download": "Télécharger"
+  },
+  "about": {
+    "eyebrow": "À propos",
+    "title": "Faire avancer le Burundi, ensemble",
+    "body": "BujaGo est un service de transport conçu ici, qui rapproche passagers et chauffeurs avec plus de choix, des attentes claires et des trajets plus sereins.",
+    "missionTitle": "Notre mission",
+    "mission": "Rendre les déplacements du quotidien plus accessibles et créer de vraies opportunités de revenus pour les chauffeurs locaux.",
+    "visionTitle": "Notre vision",
+    "vision": "Un Burundi où se déplacer est fiable, accueillant et à la portée de chacun.",
+    "rides": "Trajets effectués",
+    "drivers": "Chauffeurs locaux",
+    "cities": "Villes burundaises"
+  },
+  "ride": {
+    "eyebrow": "Voyager",
+    "title": "Une meilleure façon d’arriver",
+    "intro": "Du premier clic jusqu’à destination, commander une course reste simple et vous laisse le choix.",
+    "steps": [
+      {"title": "Demandez une course", "description": "Indiquez votre point de départ et votre destination dans BujaGo."},
+      {"title": "Convenez du tarif", "description": "Comparez les propositions et choisissez un prix qui vous convient, à vous et au chauffeur."},
+      {"title": "Profitez du trajet", "description": "Retrouvez votre chauffeur et prenez la route en toute confiance."}
+    ],
+    "benefitTitle1": "Des tarifs justes",
+    "benefitBody1": "Plus de choix et un prix clair avant le départ.",
+    "benefitTitle2": "À votre rythme",
+    "benefitBody2": "Trouvez une course au moment où vous en avez besoin.",
+    "benefitTitle3": "Un service local",
+    "benefitBody3": "Une application pensée pour la vie au Burundi."
+  },
+  "drive": {
+    "eyebrow": "Conduire",
+    "title": "Votre temps. Vos revenus.",
+    "intro": "Prenez le volant à votre façon. BujaGo offre plus de flexibilité aux chauffeurs locaux.",
+    "steps": [
+      "Installez BujaGo et choisissez Chauffeur.",
+      "Complétez votre profil et envoyez vos documents.",
+      "Une fois approuvé, connectez-vous et acceptez les courses qui vous conviennent."
+    ],
+    "requirements": ["Un permis de conduire valide", "Un véhicule en bon état", "Un smartphone avec BujaGo"],
+    "roleNote": "Choisissez Chauffeur à l’ouverture de l’application.",
+    "requirementsTitle": "Ce qu’il faut",
+    "download": "Commencer à conduire"
+  },
+  "safety": {
+    "eyebrow": "Sécurité",
+    "title": "Chaque trajet mérite la tranquillité",
+    "intro": "Des outils pratiques et une équipe disponible contribuent à des trajets plus sereins.",
+    "shareTitle": "Partagez votre trajet",
+    "shareBody": "Tenez une personne de confiance informée pendant le trajet.",
+    "verifyTitle": "Chauffeurs vérifiés",
+    "verifyBody": "Les profils des chauffeurs sont examinés avant leur première course.",
+    "supportTitle": "De l’aide quand il le faut",
+    "supportBody": "Contactez notre équipe si un trajet ne se déroule pas comme prévu.",
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {"question": "BujaGo est-elle une seule application pour passagers et chauffeurs ?", "answer": "Oui. Installez BujaGo, puis choisissez Passager ou Chauffeur à l’ouverture."},
+      {"question": "Puis-je convenir du tarif avant le trajet ?", "answer": "BujaGo permet aux passagers et aux chauffeurs de consulter et convenir du tarif avant confirmation."}
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Nous sommes là pour vous",
+    "intro": "Une question, une remarque ou une idée de partenariat ? Écrivez à notre équipe au Burundi.",
+    "name": "Votre nom",
+    "email": "Adresse e-mail",
+    "phone": "Téléphone",
+    "message": "Comment pouvons-nous vous aider ?",
+    "submit": "Envoyer le message",
+    "sending": "Envoi…",
+    "success": "Merci. Votre message a bien été envoyé.",
+    "error": "Impossible d’envoyer votre message. Réessayez.",
+    "address": "Bujumbura, Burundi",
+    "hours": "Du lundi au samedi, 8h–18h"
+  },
+  "cta": {
+    "title": "Votre prochain trajet commence ici",
+    "subtitle": "Téléchargez BujaGo et choisissez Passager ou Chauffeur dans la même application."
+  },
+  "footer": {
+    "tagline": "Le Burundi avance, un trajet à la fois.",
+    "copyright": "BujaGo. Fait avec soin au Burundi."
+  }
+}

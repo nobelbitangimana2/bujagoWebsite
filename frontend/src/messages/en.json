@@ -1,0 +1,102 @@
+{
+  "metadata": {
+    "title": "BujaGo | Your city, moving together",
+    "description": "A ride-hailing app made for Burundi. One app for riders and drivers, with more choice in every journey."
+  },
+  "home": {
+    "eyebrow": "Made for the way Burundi moves",
+    "title": "Your city, moving together.",
+    "description": "BujaGo connects people and places with a fairer, friendlier way to get around. One app for every journey.",
+    "download": "Get the app",
+    "roleNote": "One app for everyone. Choose Rider or Driver after installing."
+  },
+  "nav": {
+    "about": "About",
+    "ride": "Ride",
+    "drive": "Drive",
+    "safety": "Safety",
+    "contact": "Contact",
+    "download": "Download"
+  },
+  "about": {
+    "eyebrow": "About",
+    "title": "Moving Burundi forward, together",
+    "body": "BujaGo is a homegrown ride-hailing service bringing riders and drivers together with more choice, clearer expectations, and more ease in every journey.",
+    "missionTitle": "Our mission",
+    "mission": "Make everyday journeys more accessible and create meaningful earning opportunities for local drivers.",
+    "visionTitle": "Our vision",
+    "vision": "A Burundi where getting where you need to go is dependable, welcoming, and within reach.",
+    "rides": "Journeys completed",
+    "drivers": "Local drivers",
+    "cities": "Burundian cities"
+  },
+  "ride": {
+    "eyebrow": "Ride",
+    "title": "A better way to get there",
+    "intro": "From your first tap to your destination, getting a ride stays simple and in your hands.",
+    "steps": [
+      {"title": "Request a ride", "description": "Set your pickup and destination in the BujaGo app."},
+      {"title": "Agree on your fare", "description": "Review your options and choose a price that works for you and your driver."},
+      {"title": "Enjoy the ride", "description": "Meet your driver and get on your way with confidence."}
+    ],
+    "benefitTitle1": "Fairer fares",
+    "benefitBody1": "More choice and clear prices before your trip.",
+    "benefitTitle2": "Ready when you are",
+    "benefitBody2": "Find a ride for the moments that matter.",
+    "benefitTitle3": "Local by nature",
+    "benefitBody3": "A service shaped around life in Burundi."
+  },
+  "drive": {
+    "eyebrow": "Drive",
+    "title": "Your time. Your way to earn.",
+    "intro": "Take the wheel on your terms. BujaGo gives local drivers more flexibility and a direct way to meet nearby riders.",
+    "steps": [
+      "Install BujaGo and choose Driver.",
+      "Complete your profile and submit your documents.",
+      "Get approved, go online, and accept trips that suit you."
+    ],
+    "requirements": ["A valid driving licence", "A roadworthy vehicle", "A smartphone with BujaGo"],
+    "roleNote": "Choose Driver when you open the app.",
+    "requirementsTitle": "What you need",
+    "download": "Start driving"
+  },
+  "safety": {
+    "eyebrow": "Safety",
+    "title": "Every trip deserves peace of mind",
+    "intro": "Practical safety tools and real support help make every journey feel more considered.",
+    "shareTitle": "Share your trip",
+    "shareBody": "Keep someone you trust in the loop while you travel.",
+    "verifyTitle": "Driver verification",
+    "verifyBody": "Driver profiles are reviewed before they can take trips.",
+    "supportTitle": "Help when you need it",
+    "supportBody": "Reach our support team if a trip does not go to plan.",
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {"question": "Is BujaGo one app for riders and drivers?", "answer": "Yes. Install BujaGo once, then choose Rider or Driver when you open the app."},
+      {"question": "Can I agree on a fare before travelling?", "answer": "BujaGo lets riders and drivers review and agree on a fare before confirming a trip."}
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "We’re here to help",
+    "intro": "Questions, feedback, or a partnership idea? Send our Burundi-based team a message.",
+    "name": "Your name",
+    "email": "Email address",
+    "phone": "Phone number",
+    "message": "How can we help?",
+    "submit": "Send message",
+    "sending": "Sending…",
+    "success": "Thank you. Your message has been sent.",
+    "error": "We could not send your message. Please try again.",
+    "address": "Bujumbura, Burundi",
+    "hours": "Monday to Saturday, 8am–6pm"
+  },
+  "cta": {
+    "title": "Your next journey starts here",
+    "subtitle": "Download BujaGo and choose Rider or Driver in the same app."
+  },
+  "footer": {
+    "tagline": "Getting Burundi where it needs to go.",
+    "copyright": "BujaGo. Made with care in Burundi."
+  }
+}
