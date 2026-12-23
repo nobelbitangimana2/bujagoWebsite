@@ -1,13 +1,15 @@
 "use client";
 
 import { usePathname } from "next/navigation";
+import { setLocalePreference } from "@/app/actions/locale";
 
 export function LanguageSwitcher({ locale }: { locale: "en" | "fr" }) {
   const pathname = usePathname();
 
-  function switchLocale(nextLocale: "en" | "fr") {
+  async function switchLocale(nextLocale: "en" | "fr") {
     if (nextLocale === locale) return;
     const path = pathname.replace(/^\/(en|fr)(?=\/|$)/, `/${nextLocale}`);
+    await setLocalePreference(nextLocale);
     window.localStorage.setItem("bujago-locale", nextLocale);
     window.location.assign(path);
   }
