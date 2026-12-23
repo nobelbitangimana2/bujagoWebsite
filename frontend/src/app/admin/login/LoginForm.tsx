@@ -65,7 +65,7 @@ export default function AdminLoginForm() {
 
       const { error: resetError } =
         await supabase.auth.resetPasswordForEmail(normalizedEmail, {
-          redirectTo: `${window.location.origin}/admin/reset-password`,
+         redirectTo: `${window.location.origin}/auth/confirm`,
         });
 
       if (resetError) throw resetError;

@@ -17,50 +17,33 @@ export default function ResetPasswordForm() {
     let active = true;
 
     async function verifyRecoveryLink() {
-      try {
-        const supabase = createSupabaseBrowserClient();
-        const params = new URLSearchParams(window.location.search);
-        const code = params.get("code");
+  try {
+    const supabase = createSupabaseBrowserClient();
 
-        // Exchange the one-time recovery code for a Supabase session.
-        if (code) {
-          const { error: exchangeError } =
-            await supabase.auth.exchangeCodeForSession(code);
+    const {
+      data: { session },
+      error: sessionError,
+    } = await supabase.auth.getSession();
 
-          if (exchangeError) throw exchangeError;
+    if (sessionError) throw sessionError;
 
-          // Remove the one-time code from the visible URL.
-          window.history.replaceState(
-            {},
-            document.title,
-            window.location.pathname,
-          );
-        }
-
-        const {
-          data: { session },
-          error: sessionError,
-        } = await supabase.auth.getSession();
-
-        if (sessionError) throw sessionError;
-
-        if (!session) {
-          throw new Error(
-            "This password recovery link is invalid or has expired. Please request a new one.",
-          );
-        }
-
-        if (active) setReady(true);
-      } catch (err) {
-        if (active) {
-          setError(
-            err instanceof Error
-              ? err.message
-              : "Unable to verify the recovery link.",
-          );
-        }
-      }
+    if (!session) {
+      throw new Error(
+        "This password recovery link is invalid or has expired. Please request a new one.",
+      );
     }
+
+    if (active) setReady(true);
+  } catch (err) {
+    if (active) {
+      setError(
+        err instanceof Error
+          ? err.message
+          : "Unable to verify the recovery link.",
+      );
+    }
+  }
+}
 
     verifyRecoveryLink();
 

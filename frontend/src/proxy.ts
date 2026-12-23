@@ -13,6 +13,10 @@ const PUBLIC_ADMIN_PATHS = [
 
 export async function proxy(request: NextRequest) {
   const pathname = request.nextUrl.pathname;
+    // Allow Supabase password recovery confirmation without authentication.
+  if (pathname === "/auth/confirm") {
+    return NextResponse.next({ request });
+  }
   const isAdminRoute = pathname.startsWith("/admin");
   const isPublicAdminRoute = PUBLIC_ADMIN_PATHS.includes(pathname);
 
