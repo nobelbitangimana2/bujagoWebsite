@@ -3,6 +3,8 @@ import { redirect } from "next/navigation";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 import AdminLoginForm from "./LoginForm";
 
+export const instant = false;
+
 export default async function AdminLoginPage() {
   const supabase = await createSupabaseServerClient();
 
